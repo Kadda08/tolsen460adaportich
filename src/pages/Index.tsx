@@ -12,13 +12,13 @@ const categories = [
   {
     id: '1',
     titleKey: 'lithiumPlatform',
-    image: 'img/filename1.jpg',
+    image: './img/filename1.jpg',
     link: '/products',
   },
   {
     id: '2',
     titleKey: 'toolSet',
-    image: 'img/filename2.jpg',
+    image: './img/filename2.jpg',
     link: '/products',
   },
   {

@@ -28,7 +28,7 @@ const slides: Slide[] = [
   },
   {
     id: 3,
-    image: 'img/tres.jpg',
+    image: './img/tres.jpg',
     titleKey1: 'slide2Title',
     titleKey2: '',
     subtitleKey: 'slide2Subtitle',
